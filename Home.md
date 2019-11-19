@@ -2,7 +2,7 @@ Welcome to the AlgorithmLab wiki!
 
 1. selectionSort
 개념
-1) 가장 작은 것을 찾아(Select) [왼쪽<-]으로 Swap보낸다.
+1) 가장 작은 것을 1. 찾아(Select) [왼쪽<-]으로 Swap보낸다.
 2) 가장 작은 것의 위치를 기억해 두었다가 J 반복이(Inner loop) 끝나면 Swap 해 준다.
 3) 우측으로 이동하면서 좌측에는 작은 수가 먼저 정렬되어진다.
 
