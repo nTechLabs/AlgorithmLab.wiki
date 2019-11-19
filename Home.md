@@ -1,12 +1,12 @@
 Welcome to the AlgorithmLab wiki!
 
-1. selectionSort
+### 1. selectionSort
 개념
 1) 가장 작은 것을 1. 찾아(Select) [왼쪽<-]으로 Swap보낸다.
 2) 가장 작은 것의 위치를 기억해 두었다가 J 반복이(Inner loop) 끝나면 Swap 해 준다.
 3) 우측으로 이동하면서 좌측에는 작은 수가 먼저 정렬되어진다.
 
-2. BubbleSort
+### 2. BubbleSort
 개념
 1) 가장 큰수를 뒤로 보낸다.
 2) 바로 옆의 수와 비교하여 큰수를 [우측->]으로 Swap 보낸다..
@@ -14,7 +14,7 @@ Welcome to the AlgorithmLab wiki!
 4) 우측 끝에 가장 큰수가 먼저 정렬되고 좌측으로 이동하면서 작은수가 정렬된다.
 5) 가장 성능이 떨어진다.> 
 
-3. InsertionSort
+### 3. InsertionSort
 개념
 1) 해당 값에 대해 전체 원소와 비교하지 않는다.
 2) 해당 값의 위치에서 왼쪽의 값들은 모두 정렬되어 있으므로 반복해 비교 하지 않는다. 
